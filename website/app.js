@@ -57,6 +57,7 @@ function renderCards(selector, items) {
 
 function renderFeatures(pack) {
   const root = document.getElementById("feature-list");
+  if (!root) return;
   root.innerHTML = pack.features.items
     .map(
       (item) => `
@@ -120,6 +121,30 @@ function setLang(lang, persist) {
   applyShots(lang, pack);
   renderLangSwitch(lang);
   applyStoreLinks();
+
+  const legalTitle = {
+    privacy: {
+      "zh-Hans": "隐私政策",
+      "zh-Hant": "隱私權政策",
+      en: "Privacy Policy",
+      ja: "プライバシーポリシー",
+      ko: "개인정보 처리방침",
+    },
+    terms: {
+      "zh-Hans": "用户协议",
+      "zh-Hant": "使用者條款",
+      en: "Terms of Use",
+      ja: "利用規約",
+      ko: "이용약관",
+    },
+  };
+  const page = document.body.dataset.page;
+  if (page && legalTitle[page]) {
+    document.title = `${legalTitle[page][lang] || legalTitle[page].en} · ${pack.brand}`;
+  }
+  document.querySelectorAll("[data-legal]").forEach((el) => {
+    el.hidden = el.dataset.legal !== lang;
+  });
 
   if (persist) {
     localStorage.setItem(STORAGE_KEY, lang);
