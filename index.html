@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stash</title>
+  <meta name="description" content="Stash tracks expiry dates and period after opening for food, skincare, and medicine.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:title" content="Stash">
+  <meta property="og:description" content="See what’s still good — food, skincare, and medicine.">
+  <meta property="og:image" content="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <img src="assets/icon.png" width="36" height="36" alt="">
+        <span data-i18n="brand">Stash</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#why" data-i18n="nav.points">Why Stash</a>
+        <a href="https://apps.apple.com/app/id6808518038" data-store data-i18n="nav.download">Get the app</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language"></div>
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6808518038" data-store data-i18n="hero.cta">Download on the App Store</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker" data-i18n="hero.kicker">Food · Skincare · Medicine</p>
+          <h1 data-i18n-html="hero.title">Still good?</h1>
+          <p class="lede" data-i18n="hero.subtitle"></p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="https://apps.apple.com/app/id6808518038" data-store data-i18n="hero.cta"></a>
+            <span class="hint" data-i18n="hero.ctaHint"></span>
+          </div>
+          <ul class="chips" data-i18n-list="hero.chips"></ul>
+        </div>
+        <div class="hero-visual">
+          <figure class="phone">
+            <div class="phone-shell">
+              <img data-shot="home" src="assets/screenshots/en/home.jpg" alt="">
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="points">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker" data-i18n="points.kicker"></p>
+          <h2 data-i18n="points.title"></h2>
+        </div>
+        <div class="point-grid" data-i18n-cards="points.items"></div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker" data-i18n="features.kicker"></p>
+          <h2 data-i18n="features.title"></h2>
+        </div>
+        <div id="feature-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="why">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker" data-i18n="why.kicker"></p>
+          <h2 data-i18n="why.title"></h2>
+        </div>
+        <div class="why-grid" data-i18n-cards="why.items"></div>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="wrap">
+        <div class="download">
+          <div>
+            <h2 data-i18n="download.title"></h2>
+            <p data-i18n="download.body"></p>
+          </div>
+          <a class="btn btn-primary" href="https://apps.apple.com/app/id6808518038" data-store data-i18n="download.cta"></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span data-i18n="footer.rights">© 2026 Stash</span>
+      <div class="footer-links">
+        <a href="/privacy/" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="/terms/" data-i18n="footer.terms">Terms of Use</a>
+        <a href="mailto:duanwei@nonoor.com" data-i18n="footer.contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
