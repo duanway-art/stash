@@ -1,5 +1,5 @@
 const STORAGE_KEY = "stash-lang";
-const APP_STORE_URL = "";
+const APP_STORE_URL = "https://apps.apple.com/app/id6808518038";
 
 function detectLang() {
   const params = new URLSearchParams(location.search);
@@ -18,9 +18,19 @@ function detectLang() {
     if (tag.startsWith("zh")) return "zh-Hans";
     if (tag.startsWith("ja")) return "ja";
     if (tag.startsWith("ko")) return "ko";
+    if (tag.startsWith("es")) return "es";
+    if (tag.startsWith("fr")) return "fr";
+    if (tag.startsWith("de")) return "de";
+    if (tag.startsWith("pt-pt")) return "en";
+    if (tag.startsWith("pt")) return "pt-BR";
     if (tag.startsWith("en")) return "en";
   }
   return "en";
+}
+
+const SHOT_LANGS = new Set(["zh-Hans", "zh-Hant", "en", "ja", "ko"]);
+function shotFolder(lang) {
+  return SHOT_LANGS.has(lang) ? lang : "en";
 }
 
 function get(obj, path) {
@@ -69,7 +79,7 @@ function renderFeatures(pack) {
         </div>
         <figure class="phone">
           <div class="phone-shell">
-            <img data-shot="${item.shot}" src="assets/screenshots/${document.documentElement.dataset.lang || "en"}/${item.shot}.jpg" alt="${pack.shots[item.shot]}">
+            <img data-shot="${item.shot}" src="assets/screenshots/${shotFolder(document.documentElement.dataset.lang || "en")}/${item.shot}.jpg" alt="${pack.shots[item.shot]}">
           </div>
         </figure>
       </article>`
@@ -78,19 +88,18 @@ function renderFeatures(pack) {
 }
 
 function applyShots(lang, pack) {
+  const folder = shotFolder(lang);
   document.querySelectorAll("img[data-shot]").forEach((img) => {
     const shot = img.dataset.shot;
-    img.src = `assets/screenshots/${lang}/${shot}.jpg`;
+    img.src = `assets/screenshots/${folder}/${shot}.jpg`;
     img.alt = pack.shots[shot] || "";
   });
 }
 
 function applyStoreLinks() {
-  document.querySelectorAll('a[href="#download"]').forEach((a) => {
-    if (APP_STORE_URL) {
-      a.href = APP_STORE_URL;
-      a.removeAttribute("aria-disabled");
-    }
+  document.querySelectorAll("[data-store]").forEach((a) => {
+    a.href = APP_STORE_URL;
+    a.removeAttribute("aria-disabled");
   });
 }
 
@@ -129,6 +138,10 @@ function setLang(lang, persist) {
       en: "Privacy Policy",
       ja: "プライバシーポリシー",
       ko: "개인정보 처리방침",
+      es: "Política de privacidad",
+      fr: "Politique de confidentialité",
+      de: "Datenschutzerklärung",
+      "pt-BR": "Política de privacidade",
     },
     terms: {
       "zh-Hans": "用户协议",
@@ -136,6 +149,10 @@ function setLang(lang, persist) {
       en: "Terms of Use",
       ja: "利用規約",
       ko: "이용약관",
+      es: "Acuerdo de usuario",
+      fr: "Conditions d’utilisation",
+      de: "Nutzungsvereinbarung",
+      "pt-BR": "Termos de uso",
     },
   };
   const page = document.body.dataset.page;

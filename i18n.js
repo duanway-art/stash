@@ -11,7 +11,7 @@ const I18N = {
       kicker: "食品 · 美妆 · 药品",
       title: "家里的瓶瓶罐罐，<br>还剩多久一眼就知道。",
       subtitle:
-        "打开冰箱却不敢喝？化妆台上的精华也不确定还能不能用。记下到期日和开封后效期，临期提前提醒，桌面小组件看到最急的几件。",
+        "拍下食品、美妆或药品标签，核对识别出的日期，再记下开封后的使用期限。临期前收到提醒，桌面小组件也能查看。",
       cta: "前往 App Store 下载",
       ctaHint: "免费可管理 10 件在库物品",
       chips: ["保质期 + PAO", "到期提醒", "桌面小组件", "数据默认在本机"],
@@ -110,7 +110,7 @@ const I18N = {
       kicker: "食品 · 美妝 · 藥品",
       title: "家裡的瓶瓶罐罐，<br>還剩多久一眼就知道。",
       subtitle:
-        "打開冰箱卻不敢喝？化妝台上的精華也不確定還能不能用。記下到期日和開封後效期，到期前提醒，桌面小組件看到最急的幾件。",
+        "拍下食品、美妝品或藥品標籤，確認辨識出的日期，再記下開封後的使用期限。到期前收到提醒，也可用主畫面小工具查看。",
       cta: "前往 App Store 下載",
       ctaHint: "免費可管理 10 件在庫物品",
       chips: ["保存期限 + PAO", "到期提醒", "桌面小組件", "資料預設在本機"],
@@ -209,7 +209,7 @@ const I18N = {
       kicker: "Food · Skincare · Medicine",
       title: "Still good?<br>See it in a glance.",
       subtitle:
-        "Yogurt in the fridge, serum on the vanity, medicine in the box. Stash tracks expiry and PAO, reminds you in time, and shows the most urgent items on a widget.",
+        "Scan a label, check the date and log how long an item lasts after opening. Get reminders and see what’s due next in a Home Screen widget.",
       cta: "Download on the App Store",
       ctaHint: "Free for 10 in-stock items",
       chips: ["Expiry + PAO", "Reminders", "Home Screen widgets", "On-device by default"],
@@ -308,7 +308,7 @@ const I18N = {
       kicker: "食品 · コスメ · 薬",
       title: "その瓶、まだ使える？<br>一目でわかる。",
       subtitle:
-        "冷蔵庫のヨーグルト、化粧水、常備薬。開けた日も期限もあやふやになっていませんか。Stash は賞味期限と開封後期限を記録し、切れる前に通知。ウィジェットですぐ使うべきものを確認できます。",
+        "ラベルを撮影して読み取った日付を確認し、開封後の期限も記録。期限前に通知を受け取り、ウィジェットでも確認できます。",
       cta: "App Store で入手",
       ctaHint: "無料版は在庫 10 点まで",
       chips: ["期限 + PAO", "リマインダー", "ウィジェット", "端末内が基本"],
@@ -407,7 +407,7 @@ const I18N = {
       kicker: "식품 · 화장품 · 약",
       title: "아직 쓸 수 있을까?<br>한눈에 확인하세요.",
       subtitle:
-        "냉장고 요거트, 화장대 세럼, 약상자 감기약. Stash가 유통기한과 개봉 후 기한을 기록하고, 만료 전에 알려 주며, 위젯에서 가장 급한 물건을 보여 줍니다.",
+        "라벨을 촬영해 인식된 날짜를 확인하고 개봉 후 사용기한을 기록하세요. 기한이 다가오면 알림을 받고 위젯에서도 확인할 수 있어요.",
       cta: "App Store에서 다운로드",
       ctaHint: "무료 버전은 재고 10개까지",
       chips: ["기한 + PAO", "알림", "홈 화면 위젯", "기본적으로 기기에 저장"],
@@ -506,7 +506,7 @@ const I18N = {
       kicker: "Comida · Cosmética · Medicamentos",
       title: "¿Sigue sirviendo?<br>Se ve de un vistazo.",
       subtitle:
-        "Yogur en la nevera, sérum en el tocador, medicamento en el botiquín. Stash registra caducidad y PAO, avisa a tiempo y muestra lo más urgente en un widget.",
+        "Escanea la etiqueta, revisa la fecha y anota cuánto dura el producto una vez abierto. Recibe avisos y consulta los próximos vencimientos en el widget.",
       cta: "Descargar en App Store",
       ctaHint: "Gratis para 10 artículos en stock",
       chips: ["Caducidad + PAO", "Recordatorios", "Widgets", "Datos en el dispositivo"],
@@ -570,7 +570,7 @@ const I18N = {
       kicker: "Aliments · Cosmétique · Médicaments",
       title: "Encore bon ?<br>On le voit d’un coup d’œil.",
       subtitle:
-        "Yaourt au frigo, sérum sur la coiffeuse, médicament dans la boîte. Stash suit péremption et PAO, prévient à temps et montre l’urgent sur un widget.",
+        "Scannez une étiquette, vérifiez la date et notez la durée de conservation après ouverture. Recevez des rappels et consultez les prochaines échéances dans le widget.",
       cta: "Télécharger sur l’App Store",
       ctaHint: "Gratuit pour 10 articles en stock",
       chips: ["Péremption + PAO", "Rappels", "Widgets", "Données sur l’appareil"],
@@ -634,7 +634,7 @@ const I18N = {
       kicker: "Lebensmittel · Pflege · Medizin",
       title: "Noch gut?<br>Auf einen Blick.",
       subtitle:
-        "Joghurt im Kühlschrank, Serum auf der Kommode, Medikament in der Box. Stash merkt Ablauf und PAO, erinnert rechtzeitig und zeigt das Dringendste im Widget.",
+        "Scanne das Etikett, prüfe das Datum und notiere die Haltbarkeit nach dem Öffnen. Lass dich erinnern und behalte die nächsten Termine im Widget im Blick.",
       cta: "Im App Store laden",
       ctaHint: "Kostenlos für 10 Artikel im Bestand",
       chips: ["Ablauf + PAO", "Erinnerungen", "Widgets", "Daten auf dem Gerät"],
@@ -698,7 +698,7 @@ const I18N = {
       kicker: "Comida · Cosmética · Remédios",
       title: "Ainda está bom?<br>Dá para ver de relance.",
       subtitle:
-        "Iogurte na geladeira, sérum na penteadeira, remédio na caixinha. O Stash registra validade e PAO, avisa a tempo e mostra o mais urgente no widget.",
+        "Escaneie o rótulo, confira a data e registre o prazo após a abertura. Receba lembretes e veja os próximos vencimentos no widget.",
       cta: "Baixar na App Store",
       ctaHint: "Grátis para 10 itens em estoque",
       chips: ["Validade + PAO", "Lembretes", "Widgets", "Dados no aparelho"],

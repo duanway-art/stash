@@ -1,4 +1,4 @@
-const LOCALES = ["zh-Hans", "zh-Hant", "en", "ja", "ko"];
+const LOCALES = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "es", "fr", "de", "pt-BR"];
 
 const I18N = {
   "zh-Hans": {
@@ -6,13 +6,13 @@ const I18N = {
     brand: "瓶瓶罐罐",
     brandEn: "Stash",
     nav: { features: "功能", points: "为什么选它", download: "获取 App" },
-    lang: { "zh-Hans": "简体", "zh-Hant": "繁體", en: "EN", ja: "日本語", ko: "한국어" },
+    lang: { "zh-Hans": "简体", "zh-Hant": "繁體", en: "EN", ja: "日本語", ko: "한국어", es: "ES", fr: "FR", de: "DE", "pt-BR": "PT" },
     hero: {
       kicker: "食品 · 美妆 · 药品",
       title: "家里的瓶瓶罐罐，<br>还剩多久一眼就知道。",
       subtitle:
-        "打开冰箱却不敢喝？化妆台上的精华也不确定还能不能用。记下到期日和开封后效期，临期提前提醒，桌面小组件看到最急的几件。",
-      cta: "即将登上 App Store",
+        "拍下食品、美妆或药品标签，核对识别出的日期，再记下开封后的使用期限。临期前收到提醒，桌面小组件也能查看。",
+      cta: "前往 App Store 下载",
       ctaHint: "免费可管理 10 件在库物品",
       chips: ["保质期 + PAO", "到期提醒", "桌面小组件", "数据默认在本机"],
     },
@@ -83,7 +83,7 @@ const I18N = {
     download: {
       title: "把「还能用多久」从记忆里拿出来。",
       body: "免费可管理 10 件在库物品。需要不限数量、自定义分类和存放位置，以及更多图标时，可升级 Pro。",
-      cta: "即将登上 App Store",
+      cta: "前往 App Store 下载",
     },
     footer: {
       privacy: "隐私政策",
@@ -105,13 +105,13 @@ const I18N = {
     brand: "瓶瓶罐罐",
     brandEn: "Stash",
     nav: { features: "功能", points: "為什麼選它", download: "取得 App" },
-    lang: { "zh-Hans": "简体", "zh-Hant": "繁體", en: "EN", ja: "日本語", ko: "한국어" },
+    lang: { "zh-Hans": "简体", "zh-Hant": "繁體", en: "EN", ja: "日本語", ko: "한국어", es: "ES", fr: "FR", de: "DE", "pt-BR": "PT" },
     hero: {
       kicker: "食品 · 美妝 · 藥品",
       title: "家裡的瓶瓶罐罐，<br>還剩多久一眼就知道。",
       subtitle:
-        "打開冰箱卻不敢喝？化妝台上的精華也不確定還能不能用。記下到期日和開封後效期，到期前提醒，桌面小組件看到最急的幾件。",
-      cta: "即將登上 App Store",
+        "拍下食品、美妝品或藥品標籤，確認辨識出的日期，再記下開封後的使用期限。到期前收到提醒，也可用主畫面小工具查看。",
+      cta: "前往 App Store 下載",
       ctaHint: "免費可管理 10 件在庫物品",
       chips: ["保存期限 + PAO", "到期提醒", "桌面小組件", "資料預設在本機"],
     },
@@ -182,7 +182,7 @@ const I18N = {
     download: {
       title: "把「還能用多久」從記憶裡拿出來。",
       body: "免費可管理 10 件在庫物品。需要不限數量、自訂分類和存放位置，以及更多圖示時，可升級 Pro。",
-      cta: "即將登上 App Store",
+      cta: "前往 App Store 下載",
     },
     footer: {
       privacy: "隱私權政策",
@@ -204,13 +204,13 @@ const I18N = {
     brand: "Stash",
     brandEn: "Stash",
     nav: { features: "Features", points: "Why Stash", download: "Get the app" },
-    lang: { "zh-Hans": "简体", "zh-Hant": "繁體", en: "EN", ja: "日本語", ko: "한국어" },
+    lang: { "zh-Hans": "简体", "zh-Hant": "繁體", en: "EN", ja: "日本語", ko: "한국어", es: "ES", fr: "FR", de: "DE", "pt-BR": "PT" },
     hero: {
       kicker: "Food · Skincare · Medicine",
       title: "Still good?<br>See it in a glance.",
       subtitle:
-        "Yogurt in the fridge, serum on the vanity, medicine in the box. Stash tracks expiry and PAO, reminds you in time, and shows the most urgent items on a widget.",
-      cta: "Coming to the App Store",
+        "Scan a label, check the date and log how long an item lasts after opening. Get reminders and see what’s due next in a Home Screen widget.",
+      cta: "Download on the App Store",
       ctaHint: "Free for 10 in-stock items",
       chips: ["Expiry + PAO", "Reminders", "Home Screen widgets", "On-device by default"],
     },
@@ -281,7 +281,7 @@ const I18N = {
     download: {
       title: "Turn “is this still good?” into a list.",
       body: "The free version manages 10 in-stock items. Upgrade to Pro for unlimited items, custom categories and places, and extra app icons.",
-      cta: "Coming to the App Store",
+      cta: "Download on the App Store",
     },
     footer: {
       privacy: "Privacy Policy",
@@ -303,13 +303,13 @@ const I18N = {
     brand: "Stash",
     brandEn: "Stash",
     nav: { features: "機能", points: "選ぶ理由", download: "アプリを入手" },
-    lang: { "zh-Hans": "简体", "zh-Hant": "繁體", en: "EN", ja: "日本語", ko: "한국어" },
+    lang: { "zh-Hans": "简体", "zh-Hant": "繁體", en: "EN", ja: "日本語", ko: "한국어", es: "ES", fr: "FR", de: "DE", "pt-BR": "PT" },
     hero: {
       kicker: "食品 · コスメ · 薬",
       title: "その瓶、まだ使える？<br>一目でわかる。",
       subtitle:
-        "冷蔵庫のヨーグルト、化粧水、常備薬。開けた日も期限もあやふやになっていませんか。Stash は賞味期限と開封後期限を記録し、切れる前に通知。ウィジェットですぐ使うべきものを確認できます。",
-      cta: "App Store 近日公開",
+        "ラベルを撮影して読み取った日付を確認し、開封後の期限も記録。期限前に通知を受け取り、ウィジェットでも確認できます。",
+      cta: "App Store で入手",
       ctaHint: "無料版は在庫 10 点まで",
       chips: ["期限 + PAO", "リマインダー", "ウィジェット", "端末内が基本"],
     },
@@ -380,7 +380,7 @@ const I18N = {
     download: {
       title: "「まだ使える？」を、記憶に頼らない。",
       body: "無料版は在庫 10 点まで。点数無制限、カテゴリや置き場所のカスタム、追加アイコンは Pro で利用できます。",
-      cta: "App Store 近日公開",
+      cta: "App Store で入手",
     },
     footer: {
       privacy: "プライバシーポリシー",
@@ -402,13 +402,13 @@ const I18N = {
     brand: "Stash",
     brandEn: "Stash",
     nav: { features: "기능", points: "왜 Stash인가", download: "앱 받기" },
-    lang: { "zh-Hans": "简体", "zh-Hant": "繁體", en: "EN", ja: "日本語", ko: "한국어" },
+    lang: { "zh-Hans": "简体", "zh-Hant": "繁體", en: "EN", ja: "日本語", ko: "한국어", es: "ES", fr: "FR", de: "DE", "pt-BR": "PT" },
     hero: {
       kicker: "식품 · 화장품 · 약",
       title: "아직 쓸 수 있을까?<br>한눈에 확인하세요.",
       subtitle:
-        "냉장고 요거트, 화장대 세럼, 약상자 감기약. Stash가 유통기한과 개봉 후 기한을 기록하고, 만료 전에 알려 주며, 위젯에서 가장 급한 물건을 보여 줍니다.",
-      cta: "App Store 곧 출시",
+        "라벨을 촬영해 인식된 날짜를 확인하고 개봉 후 사용기한을 기록하세요. 기한이 다가오면 알림을 받고 위젯에서도 확인할 수 있어요.",
+      cta: "App Store에서 다운로드",
       ctaHint: "무료 버전은 재고 10개까지",
       chips: ["기한 + PAO", "알림", "홈 화면 위젯", "기본적으로 기기에 저장"],
     },
@@ -479,7 +479,7 @@ const I18N = {
     download: {
       title: "「아직 쓸 수 있을까」를 기억에 맡기지 마세요.",
       body: "무료 버전은 재고 10개까지. 개수 무제한, 맞춤 카테고리와 보관 위치, 추가 아이콘은 Pro에서 사용할 수 있습니다.",
-      cta: "App Store 곧 출시",
+      cta: "App Store에서 다운로드",
     },
     footer: {
       privacy: "개인정보 처리방침",
@@ -494,6 +494,262 @@ const I18N = {
       detail: "항목 상세와 카운트다운",
       insights: "통계 화면",
       widgets: "홈 화면 위젯",
+    },
+  },
+  es: {
+    htmlLang: "es",
+    brand: "Stash",
+    brandEn: "Stash",
+    nav: { features: "Funciones", points: "Por qué Stash", download: "Obtener la app" },
+    lang: { "zh-Hans": "简体", "zh-Hant": "繁體", en: "EN", ja: "日本語", ko: "한국어", es: "ES", fr: "FR", de: "DE", "pt-BR": "PT" },
+    hero: {
+      kicker: "Comida · Cosmética · Medicamentos",
+      title: "¿Sigue sirviendo?<br>Se ve de un vistazo.",
+      subtitle:
+        "Escanea la etiqueta, revisa la fecha y anota cuánto dura el producto una vez abierto. Recibe avisos y consulta los próximos vencimientos en el widget.",
+      cta: "Descargar en App Store",
+      ctaHint: "Gratis para 10 artículos en stock",
+      chips: ["Caducidad + PAO", "Recordatorios", "Widgets", "Datos en el dispositivo"],
+    },
+    points: {
+      kicker: "Para qué sirve",
+      title: "Menos desperdicio. Menos dudas.",
+      items: [
+        { title: "Comida, cosmética y medicamentos", body: "Una cuenta atrás para nevera, tocador y botiquín, en lugar de notas que nunca abres." },
+        { title: "Fecha fija, o tras abrir", body: "La leche tiene fecha impresa. Los sérums, 6M / 12M. Stash cubre las dos." },
+        { title: "Empieza por lo urgente", body: "Caducado, crítico, pronto o aún bueno. Usa la cuenta atrás, no un scroll interminable." },
+        { title: "Vigílalo desde la pantalla de inicio", body: "Los widgets muestran lo que debes usar primero, sin abrir la app." },
+      ],
+    },
+    features: {
+      kicker: "Funciones",
+      title: "De un bote a una lista de fiar.",
+      items: [
+        { shot: "home", kicker: "Inicio", title: "Qué caduca primero", body: "Un resumen de caducados, 3 días, 7 días y aún buenos. Atiende lo urgente antes de recorrer toda la lista." },
+        { shot: "add", kicker: "Añadir", title: "Periodo tras apertura", body: "Usa la fecha impresa o el PAO. En cosmética, el 6M / 12M cuenta desde el día que lo abres." },
+        { shot: "inventory", kicker: "Inventario", title: "Encuéntralo por sitio", body: "Nevera, congelador, tocador, botiquín: cada bote tiene sitio. Filtra por estado y lugar." },
+        { shot: "detail", kicker: "Detalle", title: "¿Cuánto le queda a este?", body: "Cuenta atrás, lugar, avisos y notas en una página. Archívalo al terminarlo para que lo caducado no atasque la lista." },
+        { shot: "insights", kicker: "Análisis", title: "Qué usas de verdad", body: "La frescura y la salud por categoría muestran si se acumula cosmética o si la nevera siempre llega justa." },
+        { shot: "widgets", kicker: "Widgets", title: "Caducidades en la pantalla de inicio", body: "Un widget pequeño para lo más urgente, o uno mediano con lista y resumen. Pasa por el teléfono y sabes qué usar hoy." },
+      ],
+    },
+    why: {
+      kicker: "Cómo funciona",
+      title: "Abre y empieza. Tus datos se quedan contigo.",
+      items: [
+        { title: "Sin cuenta", body: "Sin registro. Instala y empieza a anotar." },
+        { title: "Privacidad primero", body: "Registros y fotos se quedan en el dispositivo por defecto. No operamos un servidor para recogerlos." },
+        { title: "Sin rastreo publicitario", body: "Sin anuncios de terceros ni SDK de analítica." },
+        { title: "Funciona sin conexión", body: "Añade fechas, mira la cuenta atrás y el stock sin estar siempre en línea." },
+        { title: "Recordatorios", body: "Avisos opcionales 7 días antes, 3 días antes y el día de caducidad." },
+        { title: "iCloud opcional", body: "La lista viaja entre tus dispositivos Apple, en tu propia cuenta de iCloud." },
+      ],
+    },
+    download: {
+      title: "Convierte el «¿sigue sirviendo?» en una lista.",
+      body: "La versión gratuita gestiona 10 artículos en stock. Pasa a Pro para ilimitados, categorías y sitios propios, e iconos extra.",
+      cta: "Descargar en App Store",
+    },
+    footer: { privacy: "Política de privacidad", terms: "Términos de uso", contact: "Contacto", rights: "© 2026 Stash" },
+    shots: {
+      home: "Inicio de Stash agrupado por urgencia de caducidad",
+      add: "Añadir un artículo con periodo tras apertura",
+      inventory: "Inventario filtrado por lugar",
+      detail: "Detalle y cuenta atrás",
+      insights: "Panel de análisis",
+      widgets: "Widgets de la pantalla de inicio",
+    },
+  },
+  fr: {
+    htmlLang: "fr",
+    brand: "Stash",
+    brandEn: "Stash",
+    nav: { features: "Fonctions", points: "Pourquoi Stash", download: "Obtenir l’app" },
+    lang: { "zh-Hans": "简体", "zh-Hant": "繁體", en: "EN", ja: "日本語", ko: "한국어", es: "ES", fr: "FR", de: "DE", "pt-BR": "PT" },
+    hero: {
+      kicker: "Aliments · Cosmétique · Médicaments",
+      title: "Encore bon ?<br>On le voit d’un coup d’œil.",
+      subtitle:
+        "Scannez une étiquette, vérifiez la date et notez la durée de conservation après ouverture. Recevez des rappels et consultez les prochaines échéances dans le widget.",
+      cta: "Télécharger sur l’App Store",
+      ctaHint: "Gratuit pour 10 articles en stock",
+      chips: ["Péremption + PAO", "Rappels", "Widgets", "Données sur l’appareil"],
+    },
+    points: {
+      kicker: "À quoi ça sert",
+      title: "Moins de gaspi. Moins de doute.",
+      items: [
+        { title: "Aliments, cosmétique, médicaments", body: "Un compte à rebours pour le frigo, la coiffeuse et la pharmacie, plutôt que des notes jamais ouvertes." },
+        { title: "Date imprimée, ou après ouverture", body: "Le lait a une date. Les sérums, 6M / 12M. Stash gère les deux." },
+        { title: "Commencez par l’urgent", body: "Périmé, critique, bientôt, ou encore bon. Le compte à rebours, pas un long défilement." },
+        { title: "Surveillez depuis l’écran d’accueil", body: "Les widgets montrent ce qu’il faut utiliser en premier, sans ouvrir l’app." },
+      ],
+    },
+    features: {
+      kicker: "Fonctions",
+      title: "D’un flacon à une liste fiable.",
+      items: [
+        { shot: "home", kicker: "Accueil", title: "Ce qui expire d’abord", body: "Un aperçu des périmés, 3 jours, 7 jours et encore bons. Traitez l’urgent avant de tout parcourir." },
+        { shot: "add", kicker: "Ajouter", title: "Période après ouverture", body: "Date imprimée ou PAO. Pour la cosmétique, le 6M / 12M part du jour d’ouverture." },
+        { shot: "inventory", kicker: "Inventaire", title: "Trouvez-le par lieu", body: "Frigo, congélateur, coiffeuse, pharmacie : chaque flacon a une place. Filtrez par état et lieu." },
+        { shot: "detail", kicker: "Détail", title: "Encore bon combien de temps ?", body: "Compte à rebours, lieu, rappels et notes sur une page. Archivez une fois fini, pour que le périmé n’encombre pas la liste." },
+        { shot: "insights", kicker: "Aperçus", title: "Ce que vous utilisez vraiment", body: "Fraîcheur et santé par catégorie : trop de cosmétique, ou un frigo toujours juste." },
+        { shot: "widgets", kicker: "Widgets", title: "Dates sur l’écran d’accueil", body: "Un petit widget pour l’article le plus urgent, ou un moyen avec liste et aperçu." },
+      ],
+    },
+    why: {
+      kicker: "Fonctionnement",
+      title: "Ouvrez et commencez. Vos données restent les vôtres.",
+      items: [
+        { title: "Sans compte", body: "Pas d’inscription. Installez et notez." },
+        { title: "Vie privée d’abord", body: "Enregistrements et photos restent sur l’appareil par défaut. Nous n’avons pas de serveur pour les collecter." },
+        { title: "Pas de tracking pub", body: "Pas de pubs tierces ni de SDK d’analytique." },
+        { title: "Hors ligne", body: "Ajoutez des dates, voyez le compte à rebours et le stock sans rester en ligne." },
+        { title: "Rappels", body: "Alertes optionnelles 7 jours avant, 3 jours avant et le jour J." },
+        { title: "iCloud en option", body: "La liste circule entre vos appareils Apple, dans votre propre compte iCloud." },
+      ],
+    },
+    download: {
+      title: "Transformez « encore bon ? » en une liste.",
+      body: "La version gratuite gère 10 articles en stock. Passez à Pro pour l’illimité, des catégories et lieux perso, et d’autres icônes.",
+      cta: "Télécharger sur l’App Store",
+    },
+    footer: { privacy: "Politique de confidentialité", terms: "Conditions d’utilisation", contact: "Contact", rights: "© 2026 Stash" },
+    shots: {
+      home: "Accueil Stash groupé par urgence de péremption",
+      add: "Ajouter un article avec période après ouverture",
+      inventory: "Inventaire filtré par lieu",
+      detail: "Détail et compte à rebours",
+      insights: "Tableau d’aperçus",
+      widgets: "Widgets de l’écran d’accueil",
+    },
+  },
+  de: {
+    htmlLang: "de",
+    brand: "Stash",
+    brandEn: "Stash",
+    nav: { features: "Funktionen", points: "Warum Stash", download: "App holen" },
+    lang: { "zh-Hans": "简体", "zh-Hant": "繁體", en: "EN", ja: "日本語", ko: "한국어", es: "ES", fr: "FR", de: "DE", "pt-BR": "PT" },
+    hero: {
+      kicker: "Lebensmittel · Pflege · Medizin",
+      title: "Noch gut?<br>Auf einen Blick.",
+      subtitle:
+        "Scanne das Etikett, prüfe das Datum und notiere die Haltbarkeit nach dem Öffnen. Lass dich erinnern und behalte die nächsten Termine im Widget im Blick.",
+      cta: "Im App Store laden",
+      ctaHint: "Kostenlos für 10 Artikel im Bestand",
+      chips: ["Ablauf + PAO", "Erinnerungen", "Widgets", "Daten auf dem Gerät"],
+    },
+    points: {
+      kicker: "Wozu es hilft",
+      title: "Weniger wegwerfen. Weniger raten.",
+      items: [
+        { title: "Lebensmittel, Pflege, Medizin", body: "Ein Countdown für Kühlschrank, Kommode und Medikamentenbox – statt Notizen, die niemand öffnet." },
+        { title: "Aufgedrucktes Datum oder nach dem Öffnen", body: "Milch hat ein Datum. Seren haben 6M / 12M. Stash kann beides." },
+        { title: "Zuerst das Dringende", body: "Abgelaufen, kritisch, bald oder noch gut. Countdown statt endlosem Scrollen." },
+        { title: "Vom Home-Bildschirm im Blick", body: "Widgets zeigen, was du zuerst aufbrauchen solltest, ohne die App zu öffnen." },
+      ],
+    },
+    features: {
+      kicker: "Funktionen",
+      title: "Von einer Flasche zu einer Liste, der du traust.",
+      items: [
+        { shot: "home", kicker: "Start", title: "Was zuerst abläuft", body: "Überblick über Abgelaufenes, 3 Tage, 7 Tage und noch Gutem. Erst das Dringende, dann der Rest." },
+        { shot: "add", kicker: "Hinzufügen", title: "Zeitraum nach dem Öffnen", body: "Aufgedrucktes Datum oder PAO. Bei Pflege zählt 6M / 12M ab dem Öffnungstag." },
+        { shot: "inventory", kicker: "Bestand", title: "Nach Ort finden", body: "Kühlschrank, Gefrierfach, Kommode, Medikamentenbox – jede Flasche hat einen Platz." },
+        { shot: "detail", kicker: "Details", title: "Wie lange ist das noch gut?", body: "Countdown, Ort, Erinnerungen und Notizen auf einer Seite. Nach dem Aufbrauchen archivieren." },
+        { shot: "insights", kicker: "Einblicke", title: "Was du wirklich verbrauchst", body: "Frische und Kategorie-Gesundheit: stapelt sich Pflege, oder ist der Kühlschrank immer knapp?" },
+        { shot: "widgets", kicker: "Widgets", title: "Ablaufdaten auf dem Home-Bildschirm", body: "Kleines Widget für das Dringendste, oder mittelgroß mit Liste und Überblick." },
+      ],
+    },
+    why: {
+      kicker: "So funktioniert’s",
+      title: "Öffnen und los. Deine Daten bleiben bei dir.",
+      items: [
+        { title: "Kein Konto", body: "Keine Anmeldung. Installieren und eintragen." },
+        { title: "Privatsphäre zuerst", body: "Einträge und Fotos bleiben standardmäßig auf dem Gerät. Wir betreiben keinen Server dafür." },
+        { title: "Kein Werbe-Tracking", body: "Keine Drittanbieter-Werbung, keine Analyse-SDKs." },
+        { title: "Offline", body: "Daten eintragen, Countdown und Bestand prüfen, ohne dauernd online zu sein." },
+        { title: "Erinnerungen", body: "Optionale Hinweise 7 Tage vorher, 3 Tage vorher und am Ablauf-Tag." },
+        { title: "iCloud optional", body: "Die Liste wandert zwischen deinen Apple-Geräten, in deinem eigenen iCloud-Konto." },
+      ],
+    },
+    download: {
+      title: "Mach aus „noch gut?“ eine Liste.",
+      body: "Die kostenlose Version verwaltet 10 Artikel im Bestand. Pro: unbegrenzt, eigene Kategorien und Orte, extra Icons.",
+      cta: "Im App Store laden",
+    },
+    footer: { privacy: "Datenschutz", terms: "Nutzungsbedingungen", contact: "Kontakt", rights: "© 2026 Stash" },
+    shots: {
+      home: "Stash-Start nach Dringlichkeit gruppiert",
+      add: "Artikel mit Zeitraum nach dem Öffnen hinzufügen",
+      inventory: "Bestand nach Lagerort gefiltert",
+      detail: "Details und Countdown",
+      insights: "Einblicke-Übersicht",
+      widgets: "Home-Bildschirm-Widgets",
+    },
+  },
+  "pt-BR": {
+    htmlLang: "pt-BR",
+    brand: "Stash",
+    brandEn: "Stash",
+    nav: { features: "Recursos", points: "Por que o Stash", download: "Baixar o app" },
+    lang: { "zh-Hans": "简体", "zh-Hant": "繁體", en: "EN", ja: "日本語", ko: "한국어", es: "ES", fr: "FR", de: "DE", "pt-BR": "PT" },
+    hero: {
+      kicker: "Comida · Cosmética · Remédios",
+      title: "Ainda está bom?<br>Dá para ver de relance.",
+      subtitle:
+        "Escaneie o rótulo, confira a data e registre o prazo após a abertura. Receba lembretes e veja os próximos vencimentos no widget.",
+      cta: "Baixar na App Store",
+      ctaHint: "Grátis para 10 itens em estoque",
+      chips: ["Validade + PAO", "Lembretes", "Widgets", "Dados no aparelho"],
+    },
+    points: {
+      kicker: "Para que serve",
+      title: "Menos desperdício. Menos chute.",
+      items: [
+        { title: "Comida, cosmética e remédios", body: "Uma contagem regressiva para geladeira, penteadeira e caixa de remédios — em vez de notas que ninguém abre." },
+        { title: "Data impressa, ou depois de abrir", body: "O leite tem data. Os séruns, 6M / 12M. O Stash cobre os dois." },
+        { title: "Comece pelo urgente", body: "Vencido, crítico, em breve ou ainda bom. Use a contagem, não um scroll infinito." },
+        { title: "Acompanhe pela Tela de Início", body: "Os widgets mostram o que usar primeiro, sem abrir o app." },
+      ],
+    },
+    features: {
+      kicker: "Recursos",
+      title: "De um frasco a uma lista confiável.",
+      items: [
+        { shot: "home", kicker: "Início", title: "O que vence primeiro", body: "Um resumo de vencidos, 3 dias, 7 dias e ainda bons. Trate o urgente antes de varrer a lista." },
+        { shot: "add", kicker: "Adicionar", title: "Prazo após abertura", body: "Use a data impressa ou o PAO. Na cosmética, o 6M / 12M conta a partir do dia em que você abre." },
+        { shot: "inventory", kicker: "Estoque", title: "Ache pelo lugar", body: "Geladeira, freezer, penteadeira, caixa de remédios: cada frasco tem um lugar. Filtre por status e local." },
+        { shot: "detail", kicker: "Detalhe", title: "Quanto falta neste?", body: "Contagem, lugar, lembretes e notas numa página. Arquive quando acabar, para o vencido não entupir a lista." },
+        { shot: "insights", kicker: "Insights", title: "O que você realmente usa", body: "Frescor e saúde por categoria mostram se cosmética está acumulando ou se a geladeira sempre aperta." },
+        { shot: "widgets", kicker: "Widgets", title: "Validades na Tela de Início", body: "Widget pequeno para o mais urgente, ou médio com lista e visão geral." },
+      ],
+    },
+    why: {
+      kicker: "Como funciona",
+      title: "Abra e comece. Seus dados ficam com você.",
+      items: [
+        { title: "Sem conta", body: "Sem cadastro. Instale e anote." },
+        { title: "Privacidade primeiro", body: "Registros e fotos ficam no dispositivo por padrão. Não operamos servidor para coletá-los." },
+        { title: "Sem rastreio de anúncios", body: "Sem anúncios de terceiros nem SDKs de analytics." },
+        { title: "Funciona offline", body: "Adicione datas, veja a contagem e o estoque sem ficar sempre online." },
+        { title: "Lembretes", body: "Avisos opcionais 7 dias antes, 3 dias antes e no dia do vencimento." },
+        { title: "iCloud opcional", body: "A lista vai com você nos aparelhos Apple, na sua própria conta do iCloud." },
+      ],
+    },
+    download: {
+      title: "Transforme o “ainda está bom?” numa lista.",
+      body: "A versão gratuita gerencia 10 itens em estoque. No Pro: ilimitado, categorias e lugares próprios, e ícones extras.",
+      cta: "Baixar na App Store",
+    },
+    footer: { privacy: "Política de privacidade", terms: "Termos de uso", contact: "Contato", rights: "© 2026 Stash" },
+    shots: {
+      home: "Início do Stash agrupado por urgência de validade",
+      add: "Adicionar item com prazo após abertura",
+      inventory: "Estoque filtrado por local",
+      detail: "Detalhe e contagem regressiva",
+      insights: "Painel de insights",
+      widgets: "Widgets da Tela de Início",
     },
   },
 };

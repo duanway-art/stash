@@ -82,6 +82,10 @@ button { font: inherit; }
 
 .lang-switch {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  max-width: min(100%, 420px);
+  row-gap: 2px;
   padding: 3px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.8);
@@ -91,7 +95,7 @@ button { font: inherit; }
   border: 0;
   background: transparent;
   color: var(--ink-soft);
-  padding: 6px 10px;
+  padding: 6px 8px;
   border-radius: 999px;
   cursor: pointer;
   font-size: 12px;
