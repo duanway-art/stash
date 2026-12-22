@@ -1,7 +1,8 @@
 const STORAGE_KEY = "stash-lang";
-const APP_STORE_URL = "https://apps.apple.com/app/id6808518038";
+const APP_STORE_URL = window.nonoorStore?.("6808518038") || "https://apps.apple.com/us/app/id6808518038";
 
 function detectLang() {
+    if (document.documentElement.dataset.locale) return document.documentElement.dataset.locale;
   const params = new URLSearchParams(location.search);
   const fromUrl = params.get("lang");
   if (fromUrl && I18N[fromUrl]) return fromUrl;
